@@ -15,8 +15,10 @@ describe('AppController', () => {
   });
 
   describe('root', () => {
-    it('should return "Hello World!"', () => {
-      expect(appController.getHello()).toBe('Hello World!');
+    it('should return the title for the rendered page', () => {
+      expect(appController.getHello()).toEqual({
+        title: 'My First NestJS App',
+      });
     });
   });
 });

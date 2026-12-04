@@ -11,3 +11,20 @@ generator client {
 datasource db {
   provider = "mysql"
 }
+
+model SpeedingTicket  { 
+  id Int @id @default(autoincrement())
+  licencePlate String
+  
+  speed Int 
+  fine  Int
+  active Boolean @default(true)
+} 
+  
+/*
+
+licencePlate (rendszám, szöveg)
+speed (km/h, egész)
+fine (HUF, egész)
+active (logikai, alapértelmezetten igaz)
+*/
